@@ -1,0 +1,12 @@
+.skills-category {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.skills-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
