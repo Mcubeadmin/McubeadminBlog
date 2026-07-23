@@ -58,9 +58,9 @@ export default function Blogs() {
     <section className="page-section">
       <div className="container">
         {/* ── Hero ─────────────────────────────────────────────────── */}
-        <h2 className="section-title">Learning Hub</h2>
+        <h2 className="section-title">Mcubeadmin's Learning Hub</h2>
         <p className="section-subtitle">
-          I document what I learn here. Do share and spread the word if you find it useful!
+          I eagerly document what I learn here. Do share and spread the word if you find it helpful!
         </p>
 
         {!hasArticles ? (

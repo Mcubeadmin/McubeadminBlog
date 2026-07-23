@@ -592,7 +592,7 @@
   margin: 0;
   padding: 20px;
   overflow-x: auto;
-  background: #111;
+  background: var(--code-bg);
   font-size: 0.88rem;
   line-height: 1.6;
   font-family: var(--font-mono);
@@ -608,7 +608,7 @@
   justify-content: center;
   width: 30px;
   height: 30px;
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--code-btn-bg);
   border: 1px solid var(--border);
   border-radius: 6px;
   color: var(--text-muted);
@@ -623,7 +623,7 @@
 
 .code-copy-btn:hover {
   color: var(--accent);
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--code-btn-bg-hover);
 }
 
 /* Tables */
@@ -661,7 +661,7 @@
 }
 
 .markdown-body tr:hover td {
-  background: rgba(255, 255, 255, 0.015);
+  background: var(--table-row-hover);
 }
 
 /* Task lists */
